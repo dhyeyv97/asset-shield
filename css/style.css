@@ -10192,7 +10192,7 @@ header {
 	.side-menu-logo {
 		display: flex;
 		align-items: center;
-		margin-bottom: 25px;
+		/* margin-bottom: 25px; */
 		/* justify-content: center; */
 	}
 
@@ -11665,7 +11665,7 @@ header {
 	}
 
 	.logo img {
-		width: 150px;
+		width: 180px;
 	}
 
 	header {
